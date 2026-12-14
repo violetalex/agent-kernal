@@ -1,0 +1,19 @@
+# --- Rust / Cargo build artifacts (microkernel/target, mutation/target, rust/target, mutant target dirs) ---
+target/
+
+# --- Build outputs ---
+microkernel/boot.img
+*.img
+
+# --- Third-party bootloader binaries (limine, fetch separately) ---
+microkernel/limine/
+
+# --- OS / editor cruft ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# --- IDE ---
+.vscode/
+.idea/

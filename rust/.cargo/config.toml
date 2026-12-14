@@ -1,0 +1,7 @@
+# GNU 工具链（x86_64-pc-windows-gnu）：本机无 MSVC 链接器/Windows SDK，
+# 用 D:\mingw\mingw64 的 MinGW gcc 链接。
+[build]
+target = "x86_64-pc-windows-gnu"
+
+[target.x86_64-pc-windows-gnu]
+linker = "D:\\mingw\\mingw64\\bin\\gcc.exe"
